@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "employmentssaju-design-system-mqulcx89",
+  "title": "EmploymentsSaju Design System",
+  "version": "0.1.0",
+  "description": "--- name: employments-saju-design-system description: Source-backed design system extracted from jmYoo1214/EmploymentsSaju for 직장인 치트키 / App-in-Toss style prototypes. user-invocable: true ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

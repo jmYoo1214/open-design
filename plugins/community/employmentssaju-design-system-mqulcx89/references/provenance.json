@@ -1,0 +1,19 @@
+{
+  "candidateId": "1ba8eed9-82e3-4af8-81c9-4e2776aecaa6",
+  "projectId": "brand-github-e80d83",
+  "runId": "ed1eb1d0-46fd-48fe-9ea0-a9e7660b9b0a",
+  "conversationId": "8a51c7c2-4e0f-4197-801c-5a44dd412e36",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1782457630248
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 1711,
+      "copied": true
+    }
+  ]
+}
